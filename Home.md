@@ -1,13 +1,18 @@
-# Окружение разработки
+# Добро пожаловать в StudyFlow
 
-- Windows 10/11, Linux или macOS.
-- Python 3.10 или новее.
-- Git.
-- GitHub для Issues, Projects, Wiki и Actions.
-- Браузер для просмотра приложения.
+StudyFlow — учебный каталог материалов по программной инженерии. Проект показывает работу с Git, Wiki, Issues, Projects и GitHub Actions.
 
-Внешние библиотеки Python, сервер SQL и Azure не требуются. CI использует Python 3.12 на облачном runner. Собственный Windows runner проверяется отдельным ручным workflow.
+## Документация
 
-Конфигурация сборки хранится в `.github/workflows`, а её история доступна вместе с кодом.
+- [[Начало работы]]
+- [[Окружение разработки]]
+- [[Команда]]
+- [[Предстоящие события]]
 
-[[Начало работы]] · [[Home]]
+## Практики
+
+[Планирование и правила процесса](https://github.com/IlyaKlinduhov/software-engineering-practices/blob/main/PLANNING.md)
+
+[Краткие отчёты](https://github.com/IlyaKlinduhov/software-engineering-practices/blob/main/PRACTICES.md)
+
+Код и данные создаются самостоятельно для этого учебного проекта.
